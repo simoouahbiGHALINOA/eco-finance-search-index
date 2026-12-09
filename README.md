@@ -1,35 +1,22 @@
 # eco-finance-search-index
 
-A local inverted-index search engine with ranking, indexing, and exact-match verification.
+A dependency-free inverted index for searching synthetic portfolio activity descriptions.
 
-## Domain
+## What it does
 
-This repository implements financial operations behavior around accounts and transaction records.
+`PortfolioActivityIndex` validates and indexes portfolio IDs, activity kinds, currencies, integer minor-unit amounts, and short descriptions. Search normalizes case and punctuation, matches all query terms, ranks by term frequency, and breaks ties by event ID for reproducible output. Duplicate event IDs, unsupported activity types, blank descriptions, invalid currency codes, and empty queries are rejected.
 
-## Run
+All records in the demo are synthetic. Use non-sensitive operational descriptions only; the index is in memory and does not connect to financial systems, execute trades, handle payment credentials, or offer investment or credit advice.
+
+## Run and validate
 
 ```powershell
 python -m venv .venv
 .venv\Scripts\python -m pip install -e '.[dev]'
 .venv\Scripts\python -m eco_finance_search_index
-```
-
-## Architecture
-
-- SQLite persistence
-- Explicit domain validation
-- Deterministic integrity or ranking logic
-- CLI entry point
-- Unit tests
-- GitHub Actions CI
-
-## Tests
-
-```powershell
 .venv\Scripts\python -m unittest discover -s tests -v
-ruff check .
+.venv\Scripts\ruff check .
+.venv\Scripts\python -m compileall -q src tests
 ```
 
-## Scope
-
-The local service is complete for offline use. External integrations, distributed coordination, and production hosting are deliberately out of scope.
+See [architecture](docs/architecture.md) and the [project overview](docs/index.html).

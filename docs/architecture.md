@@ -1,17 +1,13 @@
 # Architecture
 
-## Purpose
+## In-memory inverted index
 
-A local inverted-index search engine with ranking, indexing, and exact-match verification.
+`PortfolioActivityIndex` accepts a validated immutable record describing a synthetic portfolio activity. It normalizes searchable text to lowercase alphanumeric tokens and keeps per-record term frequencies plus token-to-event postings. No database or external search service is used.
 
-## Domain
+## Query semantics
 
-The service is scoped to financial operations accounts and transaction records.
+Search requires at least one token and returns records containing every distinct query term. Relevance is the sum of those terms' frequencies; ties are broken by event ID. This yields repeatable results independent of insertion order for equal-scoring hits.
 
-## Persistence
+## Data boundary
 
-Records use SQLite and immutable digest-linked event rows. Verification recomputes every digest in sequence order.
-
-## Boundaries
-
-External systems, identity providers, distributed transactions, and cloud hosting are intentionally not included.
+Activity descriptions are capped at 240 characters. Only portfolio operations labels and amounts are indexed. The index is not persistent and should be populated with non-sensitive sample data; it neither executes financial actions nor accepts credentials or advice requests.
