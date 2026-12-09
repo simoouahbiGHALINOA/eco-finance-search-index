@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Activity Search | ECO Finance</title>
+  <style>
+    :root{color-scheme:light dark;font:16px/1.6 system-ui,sans-serif;background:#101820;color:#eef4f7}
+    body{max-width:900px;margin:0 auto;padding:3rem 1.25rem}
+    header,.panel{padding:1.5rem;border:1px solid #38505d;border-radius:1rem;background:#172630}
+    h1{line-height:1.15}a{color:#74d7be}.eyebrow{color:#74d7be;text-transform:uppercase;letter-spacing:.12em}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin:1rem 0}
+    code{color:#ffdc91}.notice{border-left:4px solid #ffdc91;padding:.5rem 1rem}
+  </style>
+</head>
+<body>
+  <header><p class="eyebrow">ECO Finance · Python · inverted index</p><h1>Find activity records by exact terms</h1>
+    <p>Search local synthetic portfolio activity descriptions with all-term matching and deterministic relevance ranking.</p>
+  </header>
+  <main>
+    <div class="grid">
+      <section class="panel"><h2>Indexed fields</h2><p>Portfolio and event identifiers, activity type, currency, and bounded operational description are normalized into tokens.</p></section>
+      <section class="panel"><h2>Stable results</h2><p>Term-frequency scores rank matches; event ID breaks ties. The in-memory index performs no network calls or persistence.</p></section>
+    </div>
+    <p class="notice"><strong>Use non-sensitive synthetic descriptions only.</strong> No trades, payment credentials, or investment/credit recommendations are involved.</p>
+    <p><a href="architecture.md">Architecture</a> · README is available in the repository source.</p>
+  </main>
+</body>
+</html>
