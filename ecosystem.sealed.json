@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-finance-search-index",
+  "iv": "aOZkQ2wRY5tFOekb",
+  "authTag": "NQNlVpKcgbX_m-1AGQ2v4A",
+  "ciphertext": "GhgXIN86dxH_w6CF6hhk-z7cI256l--U5fnqB2cNyg4b1vrzvIAf7bexAFZRm8ZhOjxOxlwTKWeKCD4xWV0sVGztDIFLFdZywRQwKfeM8YZKys71w3nY4uN_6XVdEWjpa1yQ0VIQXt8j3avAA6d2w6z6Lh3g90yL8tNMl18Q31ejaQTQNA5ZLqXOzJMbq6SecjLG-f4ReUsHgECNdu74N5EDw2yq2le0YpP1YGcx_lcNLfIESMjXrlpDzysrjs_cbK1NsPqxcP0njk9bkFsitlGrIKluk8iEaCS7rjQpNZlzmmomDqCorFBzektVinKUIzCG-PTa4m1kQKp4Blpp5rr0BYXFzLE6CJQygfQ_7wc2q8LQgIv96dfTVDibJAkmIkpf9Ijz1x-v9NOZk-MyyoiM8V87-x3_v4gNO2MEm7gRHMEI6QslBBgIBvj0-Noe4X5ct5m8PuMD0YaMWvV5H6qYsgT6NM1E6aCDX1StDtsimLqy5sX5rj75zXxukjAE0Hponh_EJYRs_mxyg7xedosLmSIQTIjzZjg5PJDjn7UX2fh0Gf4CIM720SPWIgq9SbcaUE_mMedjTHvyCt2X2xM6fPyv7alPQppD9DTRN_ufzQUhtQMEFOpSVDKTZ1zyyeZ_Gd8Wjg8Wsz2GHw3lhu5HsLMIYdVhyCKi5xMbHq97HpuOWhwiYH1Tm3LYOBaoU-KXoFFmTzd1Ht-UEWcXCXlMwg7Kl72sWanSm6yKR370ukH8un8QcUG-xWyFHQ",
+  "encryptedAt": "2026-12-11T07:23:19.353Z"
+}
